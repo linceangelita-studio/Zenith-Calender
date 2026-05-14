@@ -1,0 +1,25 @@
+{
+  "name": "Zenith Scheduler",
+  "short_name": "Zenith",
+  "description": "A high-performance scheduling Progressive Web App.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3652/3652191.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "New Event",
+      "url": "/?action=new-event",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/3652/3652191.png", "sizes": "512x512" }]
+    }
+  ]
+}

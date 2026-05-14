@@ -1,0 +1,6 @@
+{
+  "name": "Zenith Scheduler",
+  "description": "A high-performance, offline-first PWA calendar with recurring events and background reminders.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["pwa", "offline", "notifications"]
+}
